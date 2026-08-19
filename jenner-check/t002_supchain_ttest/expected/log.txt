@@ -1,0 +1,26 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA supchain_raw
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote supchain_raw (20 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA supchain
+
+
+NOTE: Read 20 rows from supchain_raw.
+NOTE: Wrote supchain (20 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TTEST data=supchain
+
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: PROC TTEST data=supchain
+
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.

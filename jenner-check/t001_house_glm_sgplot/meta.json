@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_house_glm_sgplot",
+  "source_file": "mcparson_Final.sas",
+  "source_blob_sha": "d5b8d350abf5d04684f83deb64e09234381c7d7a",
+  "source_commit": "97e3f3136efd8119b1d045cb64befaec874c03d4",
+  "notes": "Part 3-5 of mcparson_Final.sas: filter to Functional ~= 'Other' and FullBath <= 1, PROC SGPLOT scatter of SalePrice vs TotalBsmtSF grouped by MSZoning, PROC GLM regression of SalePrice on TotalBsmtSF and MoSold. The LIBNAME + URL-based PROC IMPORT of mcparson_house.csv was replaced with an inline DATALINES sample matching the same 13-column schema (fabricated rows, not the real Ames-derived dataset); the DATA/PROC logic is unmodified."
+}
