@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-19T07:10:00Z",
+  "_captured_run_id": "r_b18c8254e9cb439a9ef9443bc1cb786a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote supchain_raw (20 rows, 2 columns).",
+    "NOTE: Wrote supchain (20 rows, 2 columns).",
+    "NOTE: PROC TTEST statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

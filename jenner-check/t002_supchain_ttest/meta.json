@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_supchain_ttest",
+  "source_file": "mcparson_Final.sas",
+  "source_blob_sha": "d5b8d350abf5d04684f83deb64e09234381c7d7a",
+  "source_commit": "97e3f3136efd8119b1d045cb64befaec874c03d4",
+  "notes": "Open-ended Tasks Part 3 of mcparson_Final.sas: rename the 'unit price'n column to unitprice, then two PROC TTEST calls comparing mean unit price for Vietnam vs Zambia shipments. The LIBNAME + FILENAME/PROC IMPORT of the full Supply_Chain_Shipment_Pricing_Dataset.csv (data.gov SCMS shipment data) was replaced with an inline DATALINES sample carrying just the two columns the analysis reads (country, 'unit price'n), fabricated in the same value range as the public dataset; the rename and both PROC TTEST calls are unmodified."
+}
